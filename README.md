@@ -5,6 +5,10 @@ Strategy / Chain Reaction Place energy cores on a hexagonal grid. Each core has 
 
 **https://hal54.github.io/critical-mass-play/**
 
-Works on phones and desktop browsers, offline-capable once loaded. TUNE opens the developer panel; FEEL LAB opens feedback comparisons and chain demos. Add `?res=0.5` to the URL to render at half resolution on slower devices.
+Works on phones and desktop browsers. HOW TO walks through the rules; ABOUT has settings, credits and the developer tools (Feel Lab, Tune panel). Add `?res=0.5` to the URL to render at half resolution on slower devices.
 
-This repository holds only the built game (prototype v0.2, source commit `ea199da`). Source lives in the private `hal54/critical-mass` repository.
+This repository holds only the built game (prototype, source commit `bcab1c7`). Source lives in the private `hal54/critical-mass` repository.
+
+## License
+
+© 2026 Carlo Diego. All rights reserved. See `LICENSE`. Third-party notices: `THIRD_PARTY_LICENSES.txt`.
